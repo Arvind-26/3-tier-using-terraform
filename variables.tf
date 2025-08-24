@@ -1,0 +1,6 @@
+variable "region" {}
+variable "vpc_cidr" {}
+variable "instance_type" {}
+variable "ami" {}
+variable "db_username" {}
+variable "db_password" {}
